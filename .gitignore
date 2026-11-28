@@ -1,0 +1,21 @@
+# Gradle and Android Studio
+.gradle/
+build/
+.idea/
+*.iml
+local.properties
+
+# Local signing material and installable packages
+keystore.properties
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.apk
+*.aab
+
+# Local environment files
+.env
+.env.*
+!.env.example
+!.env.sample
